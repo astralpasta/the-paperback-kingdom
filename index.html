@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#263953">
+        <meta name="description" content="The Paperback Kingdom — affordable pre-loved books for curious readers.">
+        <title>The Paperback Kingdom | Pre-loved books</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <a href="#catalogue" class="skip">Skip to catalogue</a>
+        <!-- Site header and navigation -->
+        <header class="mast">
+            <div class="wrap">
+                <a class="brand" href="#home" aria-label="The Paperback Kingdom home"><span class="brand-logo"><img src="images/logo.webp" alt="The Paperback Kingdom"></span></a>
+                <nav class="nav" aria-label="Main navigation">
+                    <a href="#catalogue">The collection</a><a href="#about">Our story</a><a href="#order">How to order</a>
+                    <button id="openCart" type="button">Reading list (<span id="basketCount">0</span>)</button>
+                </nav>
+            </div>
+        </header>
+        <main id="home">
+            <!-- Homepage introduction -->
+            <section class="hero">
+                <div class="wrap">
+                    <div>
+                        <div class="eyebrow">
+                            A little kingdom for readers
+                        </div>
+                        <h1>Once upon<br>a <em>shelf.</em></h1>
+                        <p>In a library not so far away... <br> Discover pre-loved stories, curious worlds and your next favourite read.</p>
+                        <a href="#catalogue" class="cta">Explore the collection &nbsp; →</a>
+                    </div>
+                    <div class="art" aria-hidden="true">
+                        <svg viewBox="0 0 400 350" fill="none">
+                            <circle cx="200" cy="168" r="145" stroke="#b78b47" stroke-opacity=".55"/>
+                            <circle cx="200" cy="168" r="133" stroke="#b78b47" stroke-opacity=".25" stroke-dasharray="2 7"/>
+                            <path d="M200 53v20M190 63h20M75 105v14M68 112h14M320 87v17M312 95h16M324 205v12M318 211h12M86 213v12M80 219h12" stroke="#e1be80" stroke-width="1.5"/>
+                            <path d="M200 180C163 145 113 133 76 144l-8 87c47-6 93 9 132 39 39-30 85-45 132-39l-8-87c-37-11-87 1-124 36Z" fill="#b78b47" opacity=".4"/>
+                            <path d="M200 173C163 138 118 127 84 137v84c41-3 81 11 116 39 35-28 75-42 116-39v-84c-34-10-79 1-116 36Z" fill="#e2cc9e" stroke="#e1be80" stroke-width="2"/>
+                            <path d="M200 173C163 138 123 123 94 128v83c39 1 74 16 106 45 32-29 67-44 106-45v-83c-29-5-69 10-106 45Z" fill="#f5ead0" stroke="#a07a43" stroke-width="1.5"/>
+                            <path d="M200 174v82M110 149c25 2 49 11 72 27M110 164c25 2 49 11 72 27M110 179c25 2 49 11 72 27M110 194c25 2 49 11 72 27M290 149c-25 2-49 11-72 27M290 164c-25 2-49 11-72 27M290 179c-25 2-49 11-72 27M290 194c-25 2-49 11-72 27" stroke="#a58a5e" stroke-width="1.3"/>
+                            <path d="m176 104 12 7 12-19 12 19 12-7-5 22h-38Z" stroke="#e1be80" stroke-width="2"/>
+                            <path d="M143 291h114M160 300h80" stroke="#b78b47" stroke-opacity=".7"/>
+                        </svg>
+                        <div class="artnote">
+                            Every book deserves another chapter
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="ribbon">
+                <div class="wrap">
+                    <span>Pre-loved books</span><span>Pocket-friendly reads</span><span>Discover new worlds</span>
+                </div>
+            </div>
+            <!-- Catalogue: JavaScript fills the book grid -->
+            <section class="section" id="catalogue">
+                <div class="wrap">
+                    <div class="head">
+                        <div>
+                            <div class="eyebrow">
+                                Explore the shelves
+                            </div>
+                            <h2>The collection</h2>
+                            <p>Find a book. Give it a new home.</p>
+                        </div>
+                    </div>
+                    <div class="toolbar">
+                        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" aria-label="Search books" placeholder="Search by title or author…"></label>
+                        <select id="sort" aria-label="Sort books">
+                            <option value="featured">Featured</option>
+                            <option value="az">Title: A–Z</option>
+                            <option value="za">Title: Z–A</option>
+                        </select>
+                    </div>
+                    <div class="filters" id="filters" aria-label="Book categories">
+                    </div>
+                    <div class="count" id="count" aria-live="polite">
+                    </div>
+                    <div id="books" class="books">
+                    </div>
+                    <p class="disclaimer">Book images shown here may be placeholders unless actual copy photos are added. Ask for price, condition, edition, availability and shipping details before ordering.</p>
+                </div>
+            </section>
+            <!-- About the shop -->
+            <section class="about section" id="about">
+                <div class="wrap">
+                    <div>
+                        <div class="eyebrow">
+                            Our story
+                        </div>
+                        <h2>Stories deserve a second chapter.</h2>
+                        <p>The Paperback Kingdom is an independent initiative born from a love of reading, with a simple idea: make books more accessible by giving pre-loved copies a new home.</p>
+                        <p>From faraway realms to everyday discoveries, we believe a good story is worth passing on.</p>
+                    </div>
+                    <div class="aboutquote">
+                        “Once upon a shelf,<br>in a library not so far away…”<small>The Paperback Kingdom</small>
+                    </div>
+                </div>
+            </section>
+            <!-- Ordering and India Post delivery -->
+            <section class="section order" id="order">
+                <div class="wrap">
+                    <div class="eyebrow">
+                        Your next chapter
+                    </div>
+                    <h2>How to order</h2>
+                    <p>Browse here and enquire through Instagram. Delivery will be arranged via India Post, and shipping charges will be calculated and shared with you on Instagram. This website does not collect payments or personal details.</p>
+                    <div class="steps">
+                        <div class="step">
+                            <span class="n">01</span><b>Find your next read</b>
+                            <p>Explore the collection and add any titles you like to your reading list.</p>
+                        </div>
+                        <div class="step">
+                            <span class="n">02</span><b>Send an enquiry</b>
+                            <p>Copy your reading list and send it to @tpkbooks on Instagram to confirm availability, price, condition and shipping details.</p>
+                        </div>
+                        <div class="step">
+                            <span class="n">03</span><b>Arrange your order</b>
+                            <p>Delivery will be arranged via India Post. Shipping charges will be calculated based on your order and location, then shared with you on Instagram before you confirm the order.</p>
+                        </div>
+                    </div>
+                    <a id="igLink" class="cta" style="margin-top:24px" href="https://www.instagram.com/tpkbooks/" target="_blank" rel="noopener noreferrer">Visit @tpkbooks →</a>
+                </div>
+            </section>
+        </main>
+        <!-- Footer and social link -->
+        <footer class="footer">
+            <div class="wrap">
+                <div>
+                    <strong>The Paperback Kingdom</strong><br>Find a book. Give it a new home.
+                </div>
+                <span>Independent pre-loved book initiative · Delivery via India Post · India<br><a class="social" href="https://www.instagram.com/tpkbooks/" target="_blank" rel="noopener noreferrer">@tpkbooks</a></span><a href="#home">Back to top ↑</a>
+            </div>
+        </footer>
+        <!-- Reading list drawer -->
+        <div class="overlay" id="overlay">
+        </div>
+        <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" inert>
+            <div class="drawerhead">
+                <h2 id="drawerTitle">Your reading list</h2>
+                <button id="closeCart" class="close" aria-label="Close reading list">×</button>
+            </div>
+            <div id="items" class="items">
+            </div>
+            <p>Copy this enquiry to Instagram. No order is placed automatically.</p>
+            <textarea readonly id="message" aria-label="Your enquiry message"></textarea>
+            <button class="cta" id="copy" type="button">Copy enquiry</button>
+            <a id="drawerIg" class="cta" href="https://www.instagram.com/tpkbooks/" target="_blank" rel="noopener noreferrer">Open @tpkbooks</a>
+            <div class="status" id="status" role="status">
+            </div>
+        </aside>
+        <script src="script.js"></script>
+    </body>
+</html>
